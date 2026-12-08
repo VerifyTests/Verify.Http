@@ -4,7 +4,7 @@ public class CallCombos
     [Explicit]
     public void Purge()
     {
-        var path = Path.Combine(ProjectFiles.ProjectDirectory, "CallCombos");
+        var path = ProjectFiles.ProjectDirectory + "CallCombos";
         foreach (var file in Directory.EnumerateFiles(path, "*.txt"))
         {
             File.Delete(file);
