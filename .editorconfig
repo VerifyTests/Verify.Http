@@ -40,6 +40,9 @@ resharper_replace_with_single_call_to_last_or_default_highlighting = error
 # Element is localizable
 resharper_localizable_element_highlighting = none
 
+# Short-lived 'HttpClient' is not recommended
+resharper_short_lived_http_client_highlighting = none
+
 # Replace with single call to Last(..)
 resharper_replace_with_single_call_to_last_highlighting = error
 
