@@ -4,7 +4,7 @@ public class RequestCombos
     [Explicit]
     public void Purge()
     {
-        var path = Path.Combine(ProjectFiles.ProjectDirectory, "RequestCombos");
+        var path = ProjectFiles.ProjectDirectory + "RequestCombos";
         foreach (var file in Directory.EnumerateFiles(path, "*.txt"))
         {
             File.Delete(file);

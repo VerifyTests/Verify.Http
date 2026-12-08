@@ -4,7 +4,7 @@ public class ResponseCombos
     [Explicit]
     public void Purge()
     {
-        var path = Path.Combine(ProjectFiles.ProjectDirectory, "ResponseCombos");
+        var path = ProjectFiles.ProjectDirectory + "ResponseCombos";
         foreach (var file in Directory.EnumerateFiles(path, "*.txt"))
         {
             File.Delete(file);
