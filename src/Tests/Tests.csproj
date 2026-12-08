@@ -27,4 +27,5 @@
     </None>
     <!-- end-snippet -->
   </ItemGroup>
+  <Import Project="..\Verify.Http\buildTransitive\Verify.Http.props" />
 </Project>

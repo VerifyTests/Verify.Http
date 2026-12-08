@@ -11,5 +11,6 @@
     <PackageReference Include="Polyfill" PrivateAssets="all" />
     <PackageReference Include="ProjectDefaults" PrivateAssets="all" />
     <PackageReference Include="Sbom" PrivateAssets="all" />
+    <None Include="buildTransitive\*" Pack="true" PackagePath="buildTransitive" />
   </ItemGroup>
 </Project>

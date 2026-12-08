@@ -1,0 +1,5 @@
+<Project>
+  <ItemGroup>
+    <GlobalAnalyzerConfigFiles Include="$(MSBuildThisFileDirectory)Verify.Http.globalconfig" />
+  </ItemGroup>
+</Project>

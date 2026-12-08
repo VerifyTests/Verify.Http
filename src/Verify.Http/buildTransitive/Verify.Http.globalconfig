@@ -1,0 +1,5 @@
+is_global = true
+
+# Short-lived 'HttpClient' is not recommended (ReSharper/Rider ShortLivedHttpClient inspection).
+# Creating an HttpClient per test is the normal pattern when verifying http calls.
+resharper_short_lived_http_client_highlighting = none
