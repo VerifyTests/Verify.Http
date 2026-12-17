@@ -25,7 +25,7 @@
   uri5: {
     Path: http://127.0.0.1/,
     Query: {
-      name: 
+      name:
     }
   },
   uri6: /admin/databases,

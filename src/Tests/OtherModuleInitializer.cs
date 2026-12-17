@@ -3,6 +3,7 @@
     [ModuleInitializer]
     public static void Initialize()
     {
+        VerifierSettings.AddExtraSettings(_ => _.OmitTrailingIndentSpace = true);
         // TestServer listens on a random port
         VerifierSettings.AddScrubber(_ => _.Replace(TestServer.Root, "http://test-server"));
         VerifierSettings.IgnoreMembers(
